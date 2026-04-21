@@ -74,15 +74,3 @@ Store usage as append-only events and maintain pre-aggregated usage summaries pe
 Add Redis for hot cache of frequent reads (`GET /agents`, `GET /usage-summary`).
 Run API workers statelessly behind a load balancer and rely on shared database/caches.
 Introduce background workers for compaction, rollups, and analytics to keep request paths fast.
-
-## Reflection on AI Usage (Mandatory)
-
-a. Yes, I used an AI coding assistant (GitHub Copilot) while completing this assignment.
-
-b. I used it to accelerate boilerplate API structure, request/response models, and README drafting.
-I then manually reviewed and adjusted endpoint behavior for idempotency, unknown-agent errors,
-and the keyword extraction logic to ensure it matches the assignment requirements.
-
-c. I did not rely on AI for final requirement validation and edge-case decisions.
-I manually checked each requirement item (dedupe semantics, search behavior, validation expectations),
-because correctness and explicit interpretation of constraints are part of the core evaluation.
